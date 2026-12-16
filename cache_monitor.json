@@ -25,7 +25,7 @@
     "description": ""
   },
   "15169316384": {
-    "updated": "2026-12-13T14:02:04.621Z",
+    "updated": null,
     "name": "Criminality: M-Casual",
     "description": ""
   },
@@ -38,7 +38,7 @@
     "15169316384"
   ],
   "7198699370": {
-    "updated": "2026-12-15T01:48:46.888Z",
+    "updated": "2026-12-16T02:17:16.615Z",
     "name": "Design",
     "description": ""
   },
@@ -51,12 +51,12 @@
     "description": ""
   },
   "15109597882": {
-    "updated": "2026-12-14T21:33:54.901Z",
+    "updated": "2026-12-16T00:01:30.937Z",
     "name": "Criminality: DB: MAIN",
     "description": ""
   },
   "15135771643": {
-    "updated": "2026-10-30T13:28:23.608Z",
+    "updated": null,
     "name": "Criminality:DB:Casual",
     "description": ""
   },
@@ -66,7 +66,7 @@
     "15135771643"
   ],
   "15134181243": {
-    "updated": "2026-12-14T14:55:16.472Z",
+    "updated": "2026-12-16T02:17:55.62Z",
     "name": "Criminality: TZ Bench 2",
     "description": ""
   },
@@ -84,12 +84,12 @@
     "description": ""
   },
   "70763059771142": {
-    "updated": "2026-10-17T20:23:12.096Z",
+    "updated": null,
     "name": "Criminality Testing: Cope Trials",
     "description": ""
   },
   "73891168161319": {
-    "updated": null,
+    "updated": "2026-10-17T20:22:21.28Z",
     "name": "Criminality Testing: Infection",
     "description": ""
   },
@@ -106,7 +106,7 @@
     "116462129824449"
   ],
   "18221610510": {
-    "updated": "2026-12-14T13:22:07.954Z",
+    "updated": "2026-12-15T17:55:00.578Z",
     "name": "Criminality: LDB",
     "description": ""
   },
@@ -122,7 +122,7 @@
     "132651798864647"
   ],
   "107009388501312": {
-    "updated": "2026-12-15T01:36:52.608Z",
+    "updated": "2026-12-16T01:16:32.649Z",
     "name": "Map Demo",
     "description": ""
   },
@@ -138,7 +138,7 @@
     "139752105761505"
   ],
   "129948188877122": {
-    "updated": "2026-12-03T02:38:02.608Z",
+    "updated": "2026-12-15T21:07:11.359Z",
     "name": "[MAP] 07-EXTENDED: Winter",
     "description": ""
   },
@@ -194,7 +194,7 @@
     "81133102802127"
   ],
   "129199476665303": {
-    "updated": "2026-12-15T04:21:13.516Z",
+    "updated": "2026-12-16T01:34:20.862Z",
     "name": "CrimV3: Main",
     "description": ""
   },
@@ -210,7 +210,7 @@
     "118389764621848"
   ],
   "118003947305968": {
-    "updated": "2026-12-14T20:17:15.857Z",
+    "updated": "2026-12-15T17:35:00.998Z",
     "name": "CrimV3: FD Branch",
     "description": ""
   },
@@ -250,7 +250,7 @@
     "93662270869821"
   ],
   "129001805530562": {
-    "updated": "2026-12-14T23:48:16.117Z",
+    "updated": "2026-12-16T02:17:23.442Z",
     "name": "CrimV3: WS Branch",
     "description": ""
   },
@@ -258,6 +258,66 @@
     "129001805530562"
   ],
   "_eventos": [
+    {
+      "quando": "15/12/2026 23:55:29",
+      "tipo": "patch",
+      "texto": "Novo patch em CrimV3: WS Branch",
+      "jogo": "CrimV3: WS Branch"
+    },
+    {
+      "quando": "15/12/2026 23:55:24",
+      "tipo": "patch",
+      "texto": "Novo patch em CrimV3: FD Branch",
+      "jogo": "CrimV3: FD Branch"
+    },
+    {
+      "quando": "15/12/2026 23:55:21",
+      "tipo": "patch",
+      "texto": "Novo patch em CrimV3: Main",
+      "jogo": "CrimV3: Main"
+    },
+    {
+      "quando": "15/12/2026 23:55:14",
+      "tipo": "patch",
+      "texto": "Novo patch em [MAP] 07-EXTENDED: Winter",
+      "jogo": "[MAP] 07-EXTENDED: Winter"
+    },
+    {
+      "quando": "15/12/2026 23:55:12",
+      "tipo": "patch",
+      "texto": "Novo patch em Map Demo",
+      "jogo": "Map Demo"
+    },
+    {
+      "quando": "15/12/2026 23:55:09",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: LDB",
+      "jogo": "Criminality: LDB"
+    },
+    {
+      "quando": "15/12/2026 23:55:08",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality Testing: Infection",
+      "jogo": "Criminality: Testing"
+    },
+    {
+      "quando": "15/12/2026 23:55:05",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: TZ Bench 2",
+      "jogo": "Criminality: TZ Bench 2"
+    },
+    {
+      "quando": "15/12/2026 23:55:04",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: DB: MAIN",
+      "jogo": "Criminality: DBM"
+    },
+    {
+      "quando": "15/12/2026 23:55:02",
+      "tipo": "patch",
+      "texto": "Novo patch em Design",
+      "jogo": "Design"
+    },
     {
       "quando": "15/12/2026 04:02:17",
       "tipo": "patch",
@@ -1397,66 +1457,6 @@
       "tipo": "patch",
       "texto": "Novo patch em Criminality: LDB",
       "jogo": "Criminality: LDB"
-    },
-    {
-      "quando": "30/11/2026 09:24:16",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Testing",
-      "jogo": "Criminality: Testing"
-    },
-    {
-      "quando": "30/11/2026 09:24:08",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: M-Casual",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "30/11/2026 09:24:08",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Infection",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "30/11/2026 09:24:07",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Brawl",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "30/11/2026 09:24:06",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Standard",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "30/11/2026 09:24:06",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Casual",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "29/11/2026 18:16:13",
-      "tipo": "patch",
-      "texto": "Novo patch em UI Demo",
-      "jogo": "UI Demo"
-    },
-    {
-      "quando": "29/11/2026 18:16:12",
-      "tipo": "patch",
-      "texto": "Novo patch em CrimV3: WS Branch",
-      "jogo": "CrimV3: WS Branch"
-    },
-    {
-      "quando": "29/11/2026 18:16:03",
-      "tipo": "patch",
-      "texto": "Novo patch em CrimV3: Main",
-      "jogo": "CrimV3: Main"
-    },
-    {
-      "quando": "29/11/2026 18:15:56",
-      "tipo": "patch",
-      "texto": "Novo patch em CrimV3: TZ Branch",
-      "jogo": "CrimV3: TZ Branch"
     }
   ],
   "_historico": {
@@ -1756,6 +1756,10 @@
       [
         1797318106,
         1209
+      ],
+      [
+        1797389699,
+        1814
       ]
     ],
     "2798935702": [
@@ -2053,6 +2057,10 @@
       ],
       [
         1797318110,
+        0
+      ],
+      [
+        1797389702,
         0
       ]
     ],
@@ -2352,6 +2360,10 @@
       [
         1797318111,
         0
+      ],
+      [
+        1797389703,
+        0
       ]
     ],
     "5215912394": [
@@ -2649,6 +2661,10 @@
       ],
       [
         1797318113,
+        0
+      ],
+      [
+        1797389705,
         0
       ]
     ],
@@ -2948,6 +2964,10 @@
       [
         1797318114,
         0
+      ],
+      [
+        1797389706,
+        0
       ]
     ],
     "6177286460": [
@@ -3245,6 +3265,10 @@
       ],
       [
         1797318117,
+        0
+      ],
+      [
+        1797389709,
         0
       ]
     ],
@@ -3544,6 +3568,10 @@
       [
         1797318118,
         0
+      ],
+      [
+        1797389710,
+        0
       ]
     ],
     "8730819865": [
@@ -3841,6 +3869,10 @@
       ],
       [
         1797318119,
+        0
+      ],
+      [
+        1797389711,
         0
       ]
     ],
@@ -4140,6 +4172,10 @@
       [
         1797318120,
         0
+      ],
+      [
+        1797389712,
+        0
       ]
     ],
     "9203886797": [
@@ -4437,6 +4473,10 @@
       ],
       [
         1797318121,
+        0
+      ],
+      [
+        1797389713,
         0
       ]
     ],
@@ -4736,6 +4776,10 @@
       [
         1797318122,
         0
+      ],
+      [
+        1797389715,
+        0
       ]
     ],
     "9591158890": [
@@ -5033,6 +5077,10 @@
       ],
       [
         1797318123,
+        0
+      ],
+      [
+        1797389716,
         0
       ]
     ],
@@ -5332,6 +5380,10 @@
       [
         1797318124,
         0
+      ],
+      [
+        1797389717,
+        0
       ]
     ],
     "9850157277": [
@@ -5629,6 +5681,10 @@
       ],
       [
         1797318125,
+        0
+      ],
+      [
+        1797389718,
         0
       ]
     ],
@@ -5928,6 +5984,10 @@
       [
         1797318126,
         0
+      ],
+      [
+        1797389719,
+        0
       ]
     ],
     "10297958549": [
@@ -6225,6 +6285,10 @@
       ],
       [
         1797318127,
+        0
+      ],
+      [
+        1797389720,
         0
       ]
     ],
@@ -6524,6 +6588,10 @@
       [
         1797318128,
         0
+      ],
+      [
+        1797389721,
+        0
       ]
     ],
     "10411487804": [
@@ -6821,6 +6889,10 @@
       ],
       [
         1797318130,
+        0
+      ],
+      [
+        1797389722,
         0
       ]
     ],
@@ -7120,6 +7192,10 @@
       [
         1797318131,
         0
+      ],
+      [
+        1797389723,
+        0
       ]
     ],
     "10767850117": [
@@ -7417,6 +7493,10 @@
       ],
       [
         1797318132,
+        0
+      ],
+      [
+        1797389724,
         0
       ]
     ],
@@ -7716,6 +7796,10 @@
       [
         1797318133,
         0
+      ],
+      [
+        1797389726,
+        0
       ]
     ],
     "10767850508": [
@@ -8013,6 +8097,10 @@
       ],
       [
         1797318134,
+        0
+      ],
+      [
+        1797389727,
         0
       ]
     ],
@@ -8312,6 +8400,10 @@
       [
         1797318135,
         0
+      ],
+      [
+        1797389728,
+        0
       ]
     ],
     "10777061104": [
@@ -8610,6 +8702,10 @@
       [
         1797318136,
         0
+      ],
+      [
+        1797389729,
+        0
       ]
     ],
     "10778469877": [
@@ -8820,13 +8916,23 @@
       [
         1797318137,
         0
+      ],
+      [
+        1797389730,
+        0
+      ]
+    ],
+    "10788233550": [
+      [
+        1797389731,
+        0
       ]
     ]
   },
   "visitas_1494262959": {
-    "visitas": 378782768,
-    "ultima": "15/12/2026 04:01:46",
-    "novas": 120259
+    "visitas": 378893357,
+    "ultima": "15/12/2026 23:54:59",
+    "novas": 110589
   },
   "visitas_2798935702": {
     "visitas": 1,
@@ -8904,9 +9010,9 @@
     "novas": null
   },
   "visitas_10396971049": {
-    "visitas": 124,
-    "ultima": "15/12/2026 04:02:08",
-    "novas": 30
+    "visitas": 135,
+    "ultima": "15/12/2026 23:55:21",
+    "novas": 11
   },
   "visitas_10411487804": {
     "visitas": 0,
@@ -8914,9 +9020,9 @@
     "novas": null
   },
   "visitas_10764641309": {
-    "visitas": 15,
-    "ultima": "15/12/2026 04:02:11",
-    "novas": 1
+    "visitas": 17,
+    "ultima": "15/12/2026 23:55:23",
+    "novas": 2
   },
   "visitas_10767850117": {
     "visitas": 0,
@@ -8955,5 +9061,18 @@
   },
   "universo_10778469877_places": [
     "135296564255726"
+  ],
+  "visitas_10788233550": {
+    "visitas": 0,
+    "ultima": null,
+    "novas": null
+  },
+  "130176884676293": {
+    "updated": "2026-12-16T01:35:12.841Z",
+    "name": "CrimV3: ZX Branch",
+    "description": ""
+  },
+  "universo_10788233550_places": [
+    "130176884676293"
   ]
 }
