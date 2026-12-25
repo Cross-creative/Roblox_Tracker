@@ -5,27 +5,27 @@
     "description": "WINTER 2026 IS HERE! - use code \"WINTER26\"\n\nCriminality is a free roam fighting game featuring punishing and unpredictable gameplay with advanced combat mechanics and extensive weaponry. You are in SECTOR-07, the most hostile and uncontrollable sector exiled from civilized society. Arm yourselves, and prepare for the unexpected. \n\nPremium users get 30% allowance bonus! \nJoin the group for 10% extra income!\n\nNew code @ 400k likes \n\n Use !cmds in the chat to view commands in your private server"
   },
   "8343259840": {
-    "updated": "2026-12-23T20:48:43.753Z",
+    "updated": "2026-12-25T04:51:28.095Z",
     "name": "Criminality: Casual",
     "description": ""
   },
   "15169303036": {
-    "updated": "2026-12-24T16:13:43.271Z",
+    "updated": "2026-12-25T04:52:14.406Z",
     "name": "Criminality: Standard",
     "description": ""
   },
   "15169306359": {
-    "updated": "2026-12-24T10:43:32.308Z",
+    "updated": null,
     "name": "Criminality: Brawl",
     "description": ""
   },
   "15169310267": {
-    "updated": "2026-12-23T20:52:35.25Z",
+    "updated": "2026-12-25T04:53:57.616Z",
     "name": "Criminality: Infection",
     "description": ""
   },
   "15169316384": {
-    "updated": "2026-12-23T20:53:30.97Z",
+    "updated": "2026-12-25T04:54:40.837Z",
     "name": "Criminality: M-Casual",
     "description": ""
   },
@@ -94,7 +94,7 @@
     "description": ""
   },
   "116462129824449": {
-    "updated": "2026-12-23T17:25:22.492Z",
+    "updated": null,
     "name": "Criminality Testing: Standard",
     "description": ""
   },
@@ -106,7 +106,7 @@
     "116462129824449"
   ],
   "18221610510": {
-    "updated": "2026-12-25T00:58:07.443Z",
+    "updated": "2026-12-25T04:53:14.966Z",
     "name": "Criminality: LDB",
     "description": ""
   },
@@ -258,6 +258,36 @@
     "129001805530562"
   ],
   "_eventos": [
+    {
+      "quando": "25/12/2026 04:52:04",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: LDB",
+      "jogo": "Criminality: LDB"
+    },
+    {
+      "quando": "25/12/2026 04:51:56",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: M-Casual",
+      "jogo": "[❄️] Criminality"
+    },
+    {
+      "quando": "25/12/2026 04:51:56",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: Infection",
+      "jogo": "[❄️] Criminality"
+    },
+    {
+      "quando": "25/12/2026 04:51:55",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: Standard",
+      "jogo": "[❄️] Criminality"
+    },
+    {
+      "quando": "25/12/2026 04:51:55",
+      "tipo": "patch",
+      "texto": "Novo patch em Criminality: Casual",
+      "jogo": "[❄️] Criminality"
+    },
     {
       "quando": "24/12/2026 22:24:52",
       "tipo": "patch",
@@ -1427,36 +1457,6 @@
       "tipo": "patch",
       "texto": "Novo patch em Criminality: Brawl",
       "jogo": "Criminality"
-    },
-    {
-      "quando": "13/12/2026 18:22:12",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Standard",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "13/12/2026 18:22:12",
-      "tipo": "patch",
-      "texto": "Novo patch em Criminality: Casual",
-      "jogo": "Criminality"
-    },
-    {
-      "quando": "13/12/2026 03:07:21",
-      "tipo": "patch",
-      "texto": "Novo patch em CrimV3: FD Branch",
-      "jogo": "CrimV3: FD Branch"
-    },
-    {
-      "quando": "13/12/2026 03:07:19",
-      "tipo": "patch",
-      "texto": "Novo patch em CrimV3: Main",
-      "jogo": "CrimV3: Main"
-    },
-    {
-      "quando": "13/12/2026 03:07:18",
-      "tipo": "patch",
-      "texto": "Novo patch em Animating: nekulul",
-      "jogo": "Animating: nekulul"
     }
   ],
   "_historico": {
@@ -1920,6 +1920,10 @@
       [
         1798161881,
         2022
+      ],
+      [
+        1798185114,
+        1903
       ]
     ],
     "2798935702": [
@@ -2381,6 +2385,10 @@
       ],
       [
         1798161884,
+        0
+      ],
+      [
+        1798185117,
         0
       ]
     ],
@@ -2844,6 +2852,10 @@
       [
         1798161886,
         0
+      ],
+      [
+        1798185118,
+        0
       ]
     ],
     "5215912394": [
@@ -3305,6 +3317,10 @@
       ],
       [
         1798161888,
+        0
+      ],
+      [
+        1798185120,
         0
       ]
     ],
@@ -3768,6 +3784,10 @@
       [
         1798161889,
         0
+      ],
+      [
+        1798185121,
+        0
       ]
     ],
     "6177286460": [
@@ -4229,6 +4249,10 @@
       ],
       [
         1798161892,
+        0
+      ],
+      [
+        1798185124,
         0
       ]
     ],
@@ -4692,6 +4716,10 @@
       [
         1798161893,
         0
+      ],
+      [
+        1798185125,
+        0
       ]
     ],
     "8730819865": [
@@ -5153,6 +5181,10 @@
       ],
       [
         1798161894,
+        0
+      ],
+      [
+        1798185126,
         0
       ]
     ],
@@ -5616,6 +5648,10 @@
       [
         1798161895,
         0
+      ],
+      [
+        1798185127,
+        0
       ]
     ],
     "9203886797": [
@@ -6077,6 +6113,10 @@
       ],
       [
         1798161896,
+        0
+      ],
+      [
+        1798185129,
         0
       ]
     ],
@@ -6540,6 +6580,10 @@
       [
         1798161898,
         0
+      ],
+      [
+        1798185130,
+        0
       ]
     ],
     "9591158890": [
@@ -7001,6 +7045,10 @@
       ],
       [
         1798161899,
+        0
+      ],
+      [
+        1798185131,
         0
       ]
     ],
@@ -7464,6 +7512,10 @@
       [
         1798161900,
         0
+      ],
+      [
+        1798185132,
+        0
       ]
     ],
     "9850157277": [
@@ -7925,6 +7977,10 @@
       ],
       [
         1798161901,
+        0
+      ],
+      [
+        1798185133,
         0
       ]
     ],
@@ -8388,6 +8444,10 @@
       [
         1798161902,
         0
+      ],
+      [
+        1798185134,
+        0
       ]
     ],
     "10297958549": [
@@ -8849,6 +8909,10 @@
       ],
       [
         1798161903,
+        0
+      ],
+      [
+        1798185135,
         0
       ]
     ],
@@ -9312,6 +9376,10 @@
       [
         1798161905,
         0
+      ],
+      [
+        1798185136,
+        0
       ]
     ],
     "10411487804": [
@@ -9773,6 +9841,10 @@
       ],
       [
         1798161906,
+        0
+      ],
+      [
+        1798185137,
         0
       ]
     ],
@@ -10236,6 +10308,10 @@
       [
         1798161907,
         0
+      ],
+      [
+        1798185138,
+        0
       ]
     ],
     "10767850117": [
@@ -10697,6 +10773,10 @@
       ],
       [
         1798161909,
+        0
+      ],
+      [
+        1798185139,
         0
       ]
     ],
@@ -11160,6 +11240,10 @@
       [
         1798161910,
         0
+      ],
+      [
+        1798185141,
+        0
       ]
     ],
     "10767850508": [
@@ -11621,6 +11705,10 @@
       ],
       [
         1798161911,
+        0
+      ],
+      [
+        1798185142,
         0
       ]
     ],
@@ -12084,6 +12172,10 @@
       [
         1798161912,
         0
+      ],
+      [
+        1798185143,
+        0
       ]
     ],
     "10777061104": [
@@ -12546,6 +12638,10 @@
       [
         1798161913,
         0
+      ],
+      [
+        1798185144,
+        0
       ]
     ],
     "10778469877": [
@@ -12920,6 +13016,10 @@
       [
         1798161914,
         0
+      ],
+      [
+        1798185145,
+        0
       ]
     ],
     "10788233550": [
@@ -13086,13 +13186,17 @@
       [
         1798161916,
         0
+      ],
+      [
+        1798185146,
+        0
       ]
     ]
   },
   "visitas_1494262959": {
-    "visitas": 380477495,
-    "ultima": "24/12/2026 22:24:41",
-    "novas": 38344
+    "visitas": 380531916,
+    "ultima": "25/12/2026 04:51:54",
+    "novas": 54421
   },
   "visitas_2798935702": {
     "visitas": 1,
@@ -13110,9 +13214,9 @@
     "novas": null
   },
   "visitas_5235267868": {
-    "visitas": 22968,
-    "ultima": "24/12/2026 22:24:49",
-    "novas": 2
+    "visitas": 22969,
+    "ultima": "25/12/2026 04:52:01",
+    "novas": 1
   },
   "visitas_6177286460": {
     "visitas": 788,
